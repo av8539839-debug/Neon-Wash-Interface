@@ -1,0 +1,32 @@
+function iniciarLavagem() {
+    const display = document.getElementById('contador');
+    const status = document.getElementById('mensagem-status');
+    const tambor = document.querySelector('.tambor');
+let limiteRoupas = 10;
+status.textContent = "Adicionando roupas...";
+for (let i = 1; i <= limiteRoupas; i++) {
+    setTimeout(() => {
+            display.textContent = i; // Atualiza o número no HTML
+if (i ===limiteRoupas) {
+    status.textContent = "Capacidade máxima atingida! Iniciando...";
+                status.style.color = "#39FF14"; // Verde neon para sucesso
+                tambor.classList.add('girando'); // A máquina começa a girar
+            }
+        }, i * 500); // Adiciona uma peça a cada meio segundo
+    }
+}
+const hora = new Date().getHours(); 
+
+if (hora < 12) {
+    alert("Bom dia!"); // Antes das 12h
+} else if (hora < 18) {
+    alert("Boa tarde!"); // Entre 12h e 17:59h
+} else {
+    alert("Boa noite!"); // Depois das 18h
+}
+    
+
+
+
+
+
